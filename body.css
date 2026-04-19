@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: white;
+    color: black;
+}
+
+/* PAGE CONTENT */
+.container {
+    padding: 20px;
+    text-align: center;
+}
+
+/* MOVIE CARDS */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);/*3 by 3 layout*/
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.movie img {
+    width: 50%;
+    height: px;50;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.movie img:hover {
+    transform: scale(1.05);
+    border: 3px solid #ff416c;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0f0f1a;
+    margin-top: 30px;
+    font-size: 13px;
+}
